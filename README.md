@@ -8,12 +8,9 @@ Compare the exact, coarse, and CIFR-corrected versions of a frozen BERT classifi
 Run these commands from the repository root on Linux with Python 3.9.
 
 ```bash
-python3.9 -m venv ~/.venvs/cifr
-source ~/.venvs/cifr/bin/activate
 python -m pip install -r requirements.txt -r mpc.txt
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=4 MKL_NUM_THREADS=4
 ```
-
 For floating-point evaluation only, install `requirements.txt` and pass
 `--skip-mpc` to `bench.py`. CrypTen is bundled for the two-party tests.
 
