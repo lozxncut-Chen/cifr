@@ -1,0 +1,8 @@
+torchvision==0.21.0
+omegaconf==2.3.0
+onnx==1.17.0
+pandas==2.2.3
+PyYAML==6.0.2
+tensorboard==2.19.0
+future==1.0.0
+scikit-learn==1.4.2
